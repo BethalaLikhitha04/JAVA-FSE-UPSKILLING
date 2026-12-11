@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+db.properties
+*.class
+bin/
+target/
+out/
+.idea/
+.vscode/
+*.iml
+.DS_Store
